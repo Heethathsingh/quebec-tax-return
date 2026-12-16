@@ -1,0 +1,15 @@
+{
+  "_notice": "VERIFY every figure against CRA and Revenu Quebec before relying on it. Copy this file for each new tax year.",
+  "year": 2025,
+  "federal": {
+    "brackets": [[57375, 0.145], [114750, 0.205], [177882, 0.26], [253414, 0.29], [null, 0.33]],
+    "credit_rate": 0.145,
+    "basic_personal_amount": 16129,
+    "quebec_abatement_rate": 0.165
+  },
+  "quebec": {
+    "brackets": [[53255, 0.14], [106495, 0.19], [129590, 0.24], [null, 0.2575]],
+    "credit_rate": 0.14,
+    "basic_personal_amount": 18571
+  }
+}
